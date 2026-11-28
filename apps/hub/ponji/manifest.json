@@ -1,6 +1,6 @@
 {
-  "manifestVersion": 7,
-  "lastUpdated": "2026-11-16",
+  "manifestVersion": 8,
+  "lastUpdated": "2026-11-28",
   "baseUrl": "https://hub.ekushlabs.com/ponji",
   "datasets": {
     "holidays": {
@@ -14,6 +14,14 @@
         "2025": "holidays/holidays_2025.json",
         "2026": "holidays/holidays_2026.json",
         "2027": "holidays/holidays_2027.json"
+      }
+    },
+    "holidaysEdu": {
+      "version": 1,
+      "type": "by_year",
+      "path": "holidays",
+      "files": {
+        "2026": "holidays/holidays_edu_2026.json"
       }
     },
     "hijri": {

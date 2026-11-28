@@ -1,0 +1,268 @@
+{
+  "version": 1,
+  "year": "2026",
+  "academicYear": "2026",
+  "source": "Directorate of Secondary and Higher Education (DSHE), Ministry of Education — 2026 (1432-1433 BS) academic year holiday list and education calendar (revised). Memo 37.00.0000.071.04.002.02(part)-72, dated 18 February 2026 (05 Falgun 1432).",
+  "noticeUrl": "https://dshe.gov.bd/pages/notices",
+  "generatedAt": "2026-11-28T00:00:00.000Z",
+  "notes": [
+    "Covers government and non-government secondary and lower-secondary schools.",
+    "The notice counts 67 instructional days off plus 2 days reserved for heads of institutions; Friday-Saturday weekly holidays are excluded from those counts.",
+    "Single-day festivals that fall inside a long vacation block appear both as their own entry and inside the block, as in the notice.",
+    "The 2 reserved days for heads of institutions are undated and not represented."
+  ],
+  "holidays": [
+    {
+      "id": "edu_2026_01",
+      "name": "Shab-e-Miraj",
+      "namebn": "শব-ই-মিরাজ",
+      "startDate": "2026-01-17",
+      "gazetteType": "mandatoryGeneral",
+      "category": "islamic",
+      "isApproximate": true
+    },
+    {
+      "id": "edu_2026_02",
+      "name": "Saraswati Puja",
+      "namebn": "শ্রী শ্রী সরস্বতী পূজা",
+      "startDate": "2026-01-23",
+      "gazetteType": "mandatoryGeneral",
+      "category": "hindu"
+    },
+    {
+      "id": "edu_2026_03",
+      "name": "Maghi Purnima",
+      "namebn": "মাঘী পূর্ণিমা",
+      "startDate": "2026-02-01",
+      "gazetteType": "mandatoryGeneral",
+      "category": "buddhist"
+    },
+    {
+      "id": "edu_2026_04",
+      "name": "Shab-e-Barat",
+      "namebn": "শব-ই-বরাত",
+      "startDate": "2026-02-04",
+      "gazetteType": "mandatoryGeneral",
+      "category": "islamic",
+      "isApproximate": true
+    },
+    {
+      "id": "edu_2026_05",
+      "name": "Shivratri",
+      "namebn": "শ্রী শ্রী শিবরাত্রি ব্রত",
+      "startDate": "2026-02-15",
+      "gazetteType": "mandatoryGeneral",
+      "category": "hindu"
+    },
+    {
+      "id": "edu_2026_06",
+      "name": "Shaheed Dibosh & International Mother Language Day",
+      "namebn": "শহিদ দিবস ও আন্তর্জাতিক মাতৃভাষা দিবস",
+      "startDate": "2026-02-21",
+      "gazetteType": "mandatoryGeneral",
+      "category": "national"
+    },
+    {
+      "id": "edu_2026_07",
+      "name": "Doljatra",
+      "namebn": "শুভ দোলযাত্রা",
+      "startDate": "2026-03-03",
+      "gazetteType": "mandatoryGeneral",
+      "category": "hindu"
+    },
+    {
+      "id": "edu_2026_08",
+      "name": "Ramadan & Eid-ul-Fitr Vacation",
+      "namebn": "রমজান ও ঈদ-উল-ফিতর অবকাশ",
+      "startDate": "2026-02-19",
+      "endDate": "2026-03-26",
+      "gazetteType": "mandatoryGeneral",
+      "category": "islamic",
+      "description": "Continuous vacation from 19 February to 26 March, covering Ramadan, Harichand Thakur's advent, Shab-e-Qadr, Jumatul Wida, Eid-ul-Fitr and Independence Day.",
+      "descriptionbn": "১৯ ফেব্রুয়ারি থেকে ২৬ মার্চ পর্যন্ত টানা অবকাশ। এই সময়ে রমজান, হরিচাঁদ ঠাকুরের আবির্ভাব, শব-ই-কদর, জুমাতুল বিদা, ঈদ-উল-ফিতর ও স্বাধীনতা দিবস পড়েছে।",
+      "isApproximate": true
+    },
+    {
+      "id": "edu_2026_09",
+      "name": "Easter Sunday",
+      "namebn": "ইস্টার সানডে",
+      "startDate": "2026-04-05",
+      "gazetteType": "mandatoryGeneral",
+      "category": "christian"
+    },
+    {
+      "id": "edu_2026_10",
+      "name": "Boisabi Festival",
+      "namebn": "বৈসাবি উৎসব",
+      "startDate": "2026-04-12",
+      "gazetteType": "mandatoryGeneral",
+      "category": "ethnicMinority"
+    },
+    {
+      "id": "edu_2026_11",
+      "name": "Chaitra Sankranti",
+      "namebn": "চৈত্র সংক্রান্তি",
+      "startDate": "2026-04-13",
+      "gazetteType": "mandatoryGeneral",
+      "category": "ethnicMinority"
+    },
+    {
+      "id": "edu_2026_12",
+      "name": "Bangla New Year",
+      "namebn": "বাংলা নববর্ষ",
+      "startDate": "2026-04-14",
+      "gazetteType": "mandatoryGeneral",
+      "category": "cultural"
+    },
+    {
+      "id": "edu_2026_13",
+      "name": "May Day",
+      "namebn": "মে দিবস",
+      "startDate": "2026-05-01",
+      "gazetteType": "mandatoryGeneral",
+      "category": "cultural"
+    },
+    {
+      "id": "edu_2026_14",
+      "name": "Buddha Purnima",
+      "namebn": "বুদ্ধ পূর্ণিমা",
+      "startDate": "2026-05-01",
+      "gazetteType": "mandatoryGeneral",
+      "category": "buddhist"
+    },
+    {
+      "id": "edu_2026_15",
+      "name": "Eid-ul-Azha & Summer Vacation",
+      "namebn": "ঈদ-উল-আজহা ও গ্রীষ্মকালীন অবকাশ",
+      "startDate": "2026-05-24",
+      "endDate": "2026-06-04",
+      "gazetteType": "mandatoryGeneral",
+      "category": "vacation",
+      "description": "Summer vacation from 24 May to 4 June, including Eid-ul-Azha.",
+      "descriptionbn": "২৪ মে থেকে ৪ জুন পর্যন্ত অবকাশ; এই সময়ে ঈদ-উল-আজহা পড়েছে।",
+      "isApproximate": true
+    },
+    {
+      "id": "edu_2026_16",
+      "name": "Ashura (Muharram)",
+      "namebn": "পবিত্র আশুরা (মহররম)",
+      "startDate": "2026-06-26",
+      "gazetteType": "mandatoryGeneral",
+      "category": "islamic",
+      "isApproximate": true
+    },
+    {
+      "id": "edu_2026_17",
+      "name": "Ashari Purnima",
+      "namebn": "আষাঢ়ী পূর্ণিমা",
+      "startDate": "2026-07-29",
+      "gazetteType": "mandatoryGeneral",
+      "category": "buddhist"
+    },
+    {
+      "id": "edu_2026_18",
+      "name": "July Uprising Day",
+      "namebn": "জুলাই গণঅভ্যুত্থান দিবস",
+      "startDate": "2026-08-05",
+      "gazetteType": "mandatoryGeneral",
+      "category": "national"
+    },
+    {
+      "id": "edu_2026_19",
+      "name": "Akheri Chahar Somba",
+      "namebn": "আখেরি চাহার সোম্বা",
+      "startDate": "2026-08-12",
+      "gazetteType": "mandatoryGeneral",
+      "category": "islamic",
+      "isApproximate": true
+    },
+    {
+      "id": "edu_2026_20",
+      "name": "Eid-e-Miladunnabi",
+      "namebn": "ঈদ-এ-মিলাদুন্নবী (সা.)",
+      "startDate": "2026-08-26",
+      "gazetteType": "mandatoryGeneral",
+      "category": "islamic",
+      "isApproximate": true
+    },
+    {
+      "id": "edu_2026_21",
+      "name": "Janmashtami",
+      "namebn": "শুভ জন্মাষ্টমী",
+      "startDate": "2026-09-04",
+      "gazetteType": "mandatoryGeneral",
+      "category": "hindu"
+    },
+    {
+      "id": "edu_2026_22",
+      "name": "Fateha-e-Yazdaham",
+      "namebn": "ফাতেহা-ই-ইয়াজদাহম",
+      "startDate": "2026-09-24",
+      "gazetteType": "mandatoryGeneral",
+      "category": "islamic",
+      "isApproximate": true
+    },
+    {
+      "id": "edu_2026_23",
+      "name": "Madhu Purnima",
+      "namebn": "মধু পূর্ণিমা",
+      "startDate": "2026-09-26",
+      "gazetteType": "mandatoryGeneral",
+      "category": "buddhist"
+    },
+    {
+      "id": "edu_2026_24",
+      "name": "Mahalaya",
+      "namebn": "শুভ মহালয়া",
+      "startDate": "2026-10-10",
+      "gazetteType": "mandatoryGeneral",
+      "category": "hindu"
+    },
+    {
+      "id": "edu_2026_25",
+      "name": "Durga Puja Vacation",
+      "namebn": "দুর্গাপূজা অবকাশ",
+      "startDate": "2026-10-18",
+      "endDate": "2026-10-22",
+      "gazetteType": "mandatoryGeneral",
+      "category": "hindu",
+      "description": "Five-day Durga Puja vacation, 18-22 October, through the day after Bijoya Dashami.",
+      "descriptionbn": "১৮ থেকে ২২ অক্টোবর, দুর্গাপূজা উপলক্ষে পাঁচ দিনের অবকাশ।"
+    },
+    {
+      "id": "edu_2026_26",
+      "name": "Lakshmi Puja & Prabarana Purnima",
+      "namebn": "লক্ষ্মীপূজা ও প্রবারণা পূর্ণিমা",
+      "startDate": "2026-10-25",
+      "gazetteType": "mandatoryGeneral",
+      "category": "buddhist"
+    },
+    {
+      "id": "edu_2026_27",
+      "name": "Shyama Puja",
+      "namebn": "শ্রী শ্রী শ্যামাপূজা",
+      "startDate": "2026-11-08",
+      "gazetteType": "mandatoryGeneral",
+      "category": "hindu"
+    },
+    {
+      "id": "edu_2026_28",
+      "name": "Victory Day",
+      "namebn": "বিজয় দিবস",
+      "startDate": "2026-12-16",
+      "gazetteType": "mandatoryGeneral",
+      "category": "national"
+    },
+    {
+      "id": "edu_2026_29",
+      "name": "Winter Vacation & Christmas",
+      "namebn": "শীতকালীন অবকাশ ও বড়দিন",
+      "startDate": "2026-12-20",
+      "endDate": "2026-12-29",
+      "gazetteType": "mandatoryGeneral",
+      "category": "vacation",
+      "description": "Winter vacation from 20 to 29 December, including Victory Day and Christmas.",
+      "descriptionbn": "২০ থেকে ২৯ ডিসেম্বর পর্যন্ত শীতকালীন অবকাশ; এই সময়ে বিজয় দিবস ও বড়দিন পড়েছে।"
+    }
+  ]
+}
